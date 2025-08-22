@@ -1,0 +1,35 @@
+// Prisma schema for Mini Habits
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Habit {
+  id        String       @id @default(uuid())
+  title     String
+  createdAt DateTime     @default(now())
+  checks    HabitCheck[]
+  user      User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String
+}
+
+model HabitCheck {
+  id      String   @id @default(uuid())
+  day     DateTime @db.Date
+  habit   Habit    @relation(fields: [habitId], references: [id], onDelete: Cascade)
+  habitId String
+
+  @@unique([habitId, day], name: "habitId_day")
+}
+
+model User{
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  createdAt DateTime @default(now())
+  habits    Habit[]
+}

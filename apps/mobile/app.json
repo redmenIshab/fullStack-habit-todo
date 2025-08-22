@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "MiniHabits",
+    "slug": "mini-habits",
+    "scheme": "minihabits",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "jsEngine": "hermes",
+    "newArchEnabled": false,
+    "extra": {
+      "eas": {
+        "projectId": "CHANGE-ME"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+:root{--bg:#0b0b10;--fg:#f3f4f6;--muted:#9ca3af;--card:#111827}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,Arial}
+.container{max-width:720px;margin:40px auto;padding:16px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.2)}
+.row{display:flex;gap:8px;align-items:center}
+input,button{padding:10px 12px;border-radius:8px;border:1px solid #1f2937;background:#0f172a;color:var(--fg)}
+button{cursor:pointer}
+.badge{padding:4px 8px;border-radius:999px;background:#1f2937;color:#e5e7eb;font-size:12px}
+.error{color:#fca5a5}
